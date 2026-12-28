@@ -4,3 +4,4 @@ dist/
 .cache/
 .prepared/
 catalogue/
+*.wiki/
